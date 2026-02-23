@@ -61,7 +61,7 @@ npm run start
 
 <!-- We are actively funding open-source contributions through **GrantFox**! -->
 
-1. **Check our [CONTRIBUTING.md](../CONTRIBUTING.md)** for our coding standards and branching strategy.
+1. **Check our [CONTRIBUTING.md](https://github.com/WallsOfWonder/wow-gallery-web/blob/main/CONTRIBUTING.md)** for our coding standards and branching strategy.
 2. **Find a Task:** Look for issues tagged `good first issue`, `frontend` <!-- , or `grantfox-bounty` -->.
 3. **Claim & Build:** Comment on the issue to claim it, fork the repo, and submit a PR!
 
